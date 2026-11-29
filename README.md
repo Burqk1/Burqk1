@@ -50,7 +50,7 @@
 |---|---|---|
 | [Pergel](https://github.com/Burqk1/Pergel) | Local-first design tool with a Figma-style editor and a built-in MCP server for AI agents | Rust, Skia (WASM), Tauri 2, Svelte 5 |
 | [PulseDM](https://github.com/Burqk1/PulseDM) | Free, open-source download manager for Windows: multi-connection downloads, browser capture, video sites | Rust, Tauri |
-| [Otel_basic_otomasyon](https://github.com/Burqk1/Otel_basic_otomasyon) | Basic hotel management app: guests, room booking, checkout | C#, WinForms, SQL Server |
+| [Mood](https://github.com/Burqk1/mood) | Lightweight Liquid Glass Spotify client for Windows: official Soloist playback, DJ-style transitions, personal mixes, synced lyrics | Rust, egui, OpenGL |
 
 ### Web & mobile
 | Project | Description | Stack |
