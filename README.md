@@ -70,19 +70,6 @@
 | [woo-whatsapp](https://github.com/Burqk1/woo-whatsapp) | WhatsApp order notifications for WooCommerce | PHP, React |
 | [chormePriceExtens](https://github.com/Burqk1/chormePriceExtens) | Chrome extension that tracks price history on Trendyol, Hepsiburada and Amazon TR | JavaScript |
 
-### FiveM resources
-| Project | Description | Stack |
-|---|---|---|
-| [q-hud.](https://github.com/Burqk1/q-hud.) | Player and vehicle HUD with an in-game settings menu | Lua, Preact, TypeScript |
-| [qrp-multicharacter](https://github.com/Burqk1/qrp-multicharacter) | QBCore character selection and spawn selector | Lua, Vue 3 |
-| [qrp-freecam](https://github.com/Burqk1/qrp-freecam) | QBCore freecam limited to the player's surroundings | Lua, Vue 3 |
-| [codem-versions](https://github.com/Burqk1/codem-versions) | Version and changelog registry for CodeM scripts | JSON, Markdown |
-
-### Machine learning
-| Project | Description | Stack |
-|---|---|---|
-| [Shoe_defect_Detector](https://github.com/Burqk1/Shoe_defect_Detector) | Shoe defect detection with MobileNetV2 and YOLOv8 | Python, PyTorch |
-
 ###
 
 <div align="center">
