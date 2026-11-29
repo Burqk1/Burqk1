@@ -51,6 +51,7 @@
 | [Pergel](https://github.com/Burqk1/Pergel) | Local-first design tool with a Figma-style editor and a built-in MCP server for AI agents | Rust, Skia (WASM), Tauri 2, Svelte 5 |
 | [PulseDM](https://github.com/Burqk1/PulseDM) | Free, open-source download manager for Windows: multi-connection downloads, browser capture, video sites | Rust, Tauri |
 | [Mood](https://github.com/Burqk1/mood) | Lightweight Liquid Glass Spotify client for Windows: official Soloist playback, DJ-style transitions, personal mixes, synced lyrics | Rust, egui, OpenGL |
+| [GearHub](https://github.com/Burqk1/gearhub) | Lightweight Armoury Crate / iCUE replacement for ROG peripherals and a Corsair AIO: settings over USB HID, firmware update check, ~10 MB in the tray | Rust, egui, OpenGL |
 
 ### Web & mobile
 | Project | Description | Stack |
